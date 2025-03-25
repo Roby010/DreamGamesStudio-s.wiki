@@ -1,0 +1,1 @@
+If you don't have permission or are not authorized, you can't download version 7 or later. Proper authorization is required to access and download these versions. Make sure you have the necessary permissions before attempting any downloads.
